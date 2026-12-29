@@ -1,0 +1,6 @@
+# File export marketplace berisi data pembeli: jangan diunggah
+*.csv
+*.xlsx
+*.xls
+.clasp.json
+.clasprc.json
